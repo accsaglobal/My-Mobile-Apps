@@ -1,0 +1,6 @@
+{
+  "name": "Animal Quiz",
+  "description": "A fun, colorful, and interactive animal identification game for nursery school pupils.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
